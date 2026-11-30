@@ -13,19 +13,24 @@ Plain Bun (HTTP, SQLite, password hashing) and `sharp` for photos. No framework,
 
 [Русский](README_RU.md)
 
-![Dashboard](docs/screenshots/01-dashboard.png)
+![IAMS: the dashboard on desktop and phone](docs/slides/01-overview.png)
 
-| | |
+| Desktop, tablet and phone | Administrators and staff |
 |---|---|
-| ![Unit card with its history](docs/screenshots/03-unit-card.png) | ![A shipment between sites](docs/screenshots/04-shipment.png) |
-| ![Accounts and sign-ups waiting for approval](docs/screenshots/05-accounts.png) | ![The dashboard in Georgian](docs/screenshots/30-dashboard-georgian.png) |
+| ![The same equipment list on three screens](docs/slides/02-responsive.png) | ![Accounts, templates and sign-ups waiting for approval](docs/slides/03-access.png) |
+| **Second step and support** | **Operations and acts** |
+| ![Authenticator, support without an account, answers](docs/slides/04-sign-in-and-support.png) | ![A shipment and a printable act](docs/slides/05-operations.png) |
+| **One unit** | **Labels and audits** |
+| ![Unit card with its history](docs/slides/06-unit-card.png) | ![QR labels and an audit with the phone camera](docs/slides/07-labels-and-audits.png) |
+| **Repair requests** | **Sites and rooms** |
+| ![From a store's request to the service desk](docs/slides/08-repairs.png) | ![Stores on a map, rooms on a floor plan](docs/slides/09-places.png) |
+| **For the accountant** | **Languages and looks** |
+| ![Depreciation and registers](docs/slides/10-accounting.png) | ![Georgian, a dark strict look, a phone](docs/slides/11-languages-and-looks.png) |
+| **How it is built** | **The demo** |
+| ![Stack, figures and architecture](docs/slides/12-stack.png) | ![Every role one click away](docs/slides/13-demo.png) |
 
 Three layouts: sidebar from 1024 px, an icon rail from 640 px, top bar and bottom tabs on a phone (checked at 390,
-768, 1280 and 1440 px).
-
-| | | |
-|---|---|---|
-| ![Equipment on a tablet](docs/screenshots/21-equipment-tablet.png) | ![Dashboard on a phone](docs/screenshots/22-dashboard-phone.png) | ![Equipment on a phone](docs/screenshots/23-equipment-phone.png) |
+768, 1280 and 1440 px). Plain screenshots are in [docs/screenshots](docs/screenshots).
 
 ```
 bun install

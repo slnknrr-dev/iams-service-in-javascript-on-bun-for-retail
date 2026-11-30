@@ -13,19 +13,24 @@
 
 [English](README.md)
 
-![Главная](docs/screenshots/01-dashboard.png)
+![IAMS: главная на компьютере и телефоне](docs/slides/01-overview.png)
 
-| | |
+| Компьютер, планшет и телефон | Администраторы и сотрудники |
 |---|---|
-| ![Карточка единицы с историей](docs/screenshots/03-unit-card.png) | ![Отправка между объектами](docs/screenshots/04-shipment.png) |
-| ![Учётные записи и регистрации на одобрении](docs/screenshots/05-accounts.png) | ![Главная на грузинском](docs/screenshots/30-dashboard-georgian.png) |
+| ![Один и тот же список оборудования на трёх экранах](docs/slides/02-responsive.png) | ![Учётные записи, шаблоны и регистрации на одобрении](docs/slides/03-access.png) |
+| **Второй шаг и поддержка** | **Операции и акты** |
+| ![Аутентификатор, поддержка без учётной записи, ответы](docs/slides/04-sign-in-and-support.png) | ![Отправка и печатный акт](docs/slides/05-operations.png) |
+| **Одна единица** | **Этикетки и инвентаризация** |
+| ![Карточка единицы с историей](docs/slides/06-unit-card.png) | ![QR-этикетки и инвентаризация камерой телефона](docs/slides/07-labels-and-audits.png) |
+| **Заявки на ремонт** | **Объекты и помещения** |
+| ![От заявки магазина до сервисной службы](docs/slides/08-repairs.png) | ![Магазины на карте, помещения на плане этажа](docs/slides/09-places.png) |
+| **Для бухгалтера** | **Языки и оформление** |
+| ![Амортизация и реестры](docs/slides/10-accounting.png) | ![Грузинский, тёмный строгий стиль, телефон](docs/slides/11-languages-and-looks.png) |
+| **Как устроено** | **Демо** |
+| ![Стек, цифры и архитектура](docs/slides/12-stack.png) | ![Любая роль в один клик](docs/slides/13-demo.png) |
 
 Три раскладки: боковая панель от 1024 px, панель иконок от 640 px, верхняя панель и нижние вкладки на телефоне
-(проверено на 390, 768, 1280 и 1440 px).
-
-| | | |
-|---|---|---|
-| ![Оборудование на планшете](docs/screenshots/21-equipment-tablet.png) | ![Главная на телефоне](docs/screenshots/22-dashboard-phone.png) | ![Оборудование на телефоне](docs/screenshots/23-equipment-phone.png) |
+(проверено на 390, 768, 1280 и 1440 px). Обычные снимки — в [docs/screenshots](docs/screenshots).
 
 ```
 bun install
